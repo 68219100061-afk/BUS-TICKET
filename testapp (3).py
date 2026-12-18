@@ -68,7 +68,7 @@ if st.button("ยืนยันการจองตั๋ว"):
     st.subheader("สรุปคำสั่งซื้อ")
 
     st.write("ชื่อผู้โดนสาร:",name)
-    st.write("เส้นทาง:",route)
+    st.write("ประเภทตั๋ว:",ticket)
     st.write("จำนวน:",quantity,"ใบ")
     st.write("ราคาต่อตั๋ว:",price,"บาท")
 
